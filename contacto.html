@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICE BEAR | Contacto y Pedidos Especiales</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- ==================== HEADER (.navbar.bg-primary) ==================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary navbar-icebear py-2 sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center fw-bold fs-4 navbar-brand-divider" href="index.html"
+           data-bs-toggle="tooltip" data-bs-placement="bottom" title="Volver al inicio de ICE BEAR">
+          <img src="assets/img/logo-icebear.svg" alt="Logo ICE BEAR" width="42" height="42" class="me-2 rounded-circle bg-white p-1">
+          <span>ICE BEAR</span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarIceBear"
+                aria-controls="navbarIceBear" aria-expanded="false" aria-label="Mostrar menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarIceBear">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link " href="index.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Página principal y productos estrella">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="productos.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Catálogo completo por categorías">Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="destacados.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Favoritos y nuevos sabores">Destacados</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="promociones.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ofertas y paquetes especiales">Promociones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contacto.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ubicación, horarios y cotizaciones">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-3">
+            <!-- Botón Carrito con Tooltip y Badge dinámico -->
+            <button class="btn btn-link text-white position-relative p-1 text-decoration-none" type="button"
+                    data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas"
+                    title="Abrir carrito de compras">
+              <i class="bi bi-cart3 fs-4" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ver tu carrito"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="display:none;">0</span>
+            </button>
+
+            <!-- Botón Pedidos -->
+            <a href="contacto.html#seccion-pedido" class="btn btn-pedidos-nav active"
+               data-bs-toggle="tooltip" data-bs-placement="bottom" title="Haz un pedido especial para tu evento">
+              Pedidos
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container mt-4">
+    <div class="row g-4">
+      <!-- Columna Izquierda: Contacto (<section>.col-md-6) -->
+      <section class="col-md-6">
+        <div class="panel-box-icebear h-100 d-flex flex-column">
+          <div class="panel-header-icebear d-flex align-items-center gap-2">
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Contacto</span>
+          </div>
+
+          <div class="p-4 flex-grow-1 d-flex flex-column justify-content-between">
+            <div class="row align-items-center g-3">
+              <div class="col-sm-6 text-center">
+                <img src="assets/img/mapa-sucursal.svg" alt="Mapa Av. Paletas 123, CDMX" class="img-fluid rounded-4 shadow-sm border">
+              </div>
+
+              <div class="col-sm-6">
+                <div class="mb-4">
+                  <h2 class="h6 fw-bold mb-1" style="color:#0d3b66;">
+                    <i class="bi bi-geo-alt-fill me-1"></i> Nuestra dirección
+                  </h2>
+                  <p class="text-dark mb-0">Av. Paletas 123,<br>CDMX</p>
+                </div>
+
+                <div>
+                  <h2 class="h6 fw-bold mb-1" style="color:#0d3b66;">
+                    <i class="bi bi-clock-fill me-1"></i> Horarios
+                  </h2>
+                  <p class="text-dark mb-0">Lun - Dom:<br>9:00 a.m. – 9:00 p.m.</p>
+                </div>
+              </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="text-center">
+              <h3 class="h6 fw-bold mb-3" style="color:#0d3b66;">Síguenos en nuestras redes:</h3>
+              <div class="d-flex justify-content-center gap-3">
+                <a href="https://facebook.com" target="_blank" rel="noopener" class="social-circle-btn"
+                   data-bs-toggle="tooltip" title="Facebook oficial ICE BEAR"><i class="bi bi-facebook"></i></a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="social-circle-btn"
+                   data-bs-toggle="tooltip" title="Instagram @icebear.mx"><i class="bi bi-instagram"></i></a>
+                <a href="https://tiktok.com" target="_blank" rel="noopener" class="social-circle-btn"
+                   data-bs-toggle="tooltip" title="TikTok @icebear.oficial"><i class="bi bi-tiktok"></i></a>
+                <a href="https://youtube.com" target="_blank" rel="noopener" class="social-circle-btn"
+                   data-bs-toggle="tooltip" title="YouTube ICE BEAR"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Columna Derecha: Formulario Pedido Especial (<form> .form-control .form-select .form-check) -->
+      <section class="col-md-6" id="seccion-pedido">
+        <div class="panel-box-icebear h-100">
+          <div class="panel-header-icebear d-flex align-items-center justify-content-between">
+            <span><i class="bi bi-cart-check-fill me-2"></i>Realiza tu pedido especial</span>
+            <button type="button" class="btn btn-sm btn-light text-primary fw-bold rounded-pill py-0 px-2"
+                    data-bs-toggle="popover" data-bs-placement="left"
+                    title="Pedidos para Eventos"
+                    data-bs-content="Incluye hielera térmica sin costo adicional en pedidos de 25 paletas o más.">
+              <i class="bi bi-info-circle"></i> Info
+            </button>
+          </div>
+
+          <div class="p-4">
+            <form id="formPedidoEspecial" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <!-- Nombre (.form-control) -->
+                <div class="col-sm-6">
+                  <label for="inputNombre" class="form-label fw-semibold small text-dark">Nombre</label>
+                  <input type="text" class="form-control" id="inputNombre" placeholder="Tu nombre" required>
+                  <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+                </div>
+
+                <!-- Teléfono (.form-control) -->
+                <div class="col-sm-6">
+                  <label for="inputTelefono" class="form-label fw-semibold small text-dark">Teléfono</label>
+                  <input type="tel" class="form-control" id="inputTelefono" placeholder="Tu teléfono" required>
+                  <div class="invalid-feedback">Ingresa un teléfono de contacto.</div>
+                </div>
+
+                <!-- Correo electrónico (.form-control) -->
+                <div class="col-sm-6">
+                  <label for="inputCorreo" class="form-label fw-semibold small text-dark">Correo electrónico</label>
+                  <input type="email" class="form-control" id="inputCorreo" placeholder="tu@email.com" required>
+                  <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                </div>
+
+                <!-- Fecha del evento (.form-control) -->
+                <div class="col-sm-6">
+                  <label for="inputFecha" class="form-label fw-semibold small text-dark">Fecha del evento</label>
+                  <input type="date" class="form-control" id="inputFecha" required>
+                  <div class="invalid-feedback">Selecciona la fecha de entrega.</div>
+                </div>
+
+                <!-- Cantidad de paletas (.form-select) -->
+                <div class="col-12">
+                  <label for="selectCantidad" class="form-label fw-semibold small text-dark">Cantidad de paletas</label>
+                  <select class="form-select" id="selectCantidad" required>
+                    <option value="" selected disabled>Selecciona una opción</option>
+                    <option value="10 a 20 paletas (Reunión chica)">10 a 20 paletas (Reunión chica)</option>
+                    <option value="25 a 50 paletas (Fiesta mediana + hielera)">25 a 50 paletas (Fiesta mediana + hielera)</option>
+                    <option value="50 a 100 paletas (Evento grande)">50 a 100 paletas (Evento grande)</option>
+                    <option value="Más de 100 paletas (Carrito ICE BEAR)">Más de 100 paletas (Carrito ICE BEAR)</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona la cantidad estimada.</div>
+                </div>
+
+                <!-- Tipo de paletas (.form-check) -->
+                <div class="col-12">
+                  <label class="form-label fw-semibold small text-dark d-block">Tipo de paletas</label>
+                  <div class="d-flex flex-wrap gap-4">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" name="tipoPaleta" value="Frutales" id="checkFrutales" checked>
+                      <label class="form-check-label" for="checkFrutales">Frutales</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" name="tipoPaleta" value="Cremosas" id="checkCremosas">
+                      <label class="form-check-label" for="checkCremosas">Cremosas</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" name="tipoPaleta" value="Figuras" id="checkFiguras">
+                      <label class="form-check-label" for="checkFiguras">Figuras</label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Comentarios (.form-control) -->
+                <div class="col-12">
+                  <label for="inputComentarios" class="form-label fw-semibold small text-dark">Comentarios (opcional)</label>
+                  <textarea class="form-control" id="inputComentarios" rows="3" placeholder="Cuéntanos más sobre tu pedido..."></textarea>
+                </div>
+
+                <!-- Botón Enviar pedido -->
+                <div class="col-12 text-center mt-4">
+                  <button type="submit" class="btn btn-icebear px-5 py-2"
+                          data-bs-toggle="tooltip" data-bs-placement="top" title="Enviar solicitud de cotización">
+                    <i class="bi bi-send-fill me-2"></i>Enviar pedido
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Modal Confirmación Pedido Especial -->
+  <div class="modal fade" id="pedidoConfirmModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow">
+        <div class="modal-header navbar-icebear text-white rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-send-check-fill me-2"></i>¡Solicitud de Pedido Recibida!</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p class="text-dark">Hemos registrado tu pedido especial en <strong>ICE BEAR</strong>. Nuestro equipo te contactará a la brevedad para confirmar detalles.</p>
+          <div id="pedidoResumenTexto" class="alert alert-info mb-0 small"></div>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-icebear px-4" data-bs-dismiss="modal">Aceptar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER (.container-fluid.bg-dark.text-white) ==================== -->
+  <footer class="container-fluid bg-dark text-white footer-icebear py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <!-- Marca y Redes Sociales -->
+        <div class="col-md-4 d-flex align-items-center justify-content-center justify-content-md-start gap-2">
+          <img src="assets/img/logo-icebear.svg" alt="ICE BEAR" width="38" height="38" class="rounded-circle bg-white p-1">
+          <span class="fw-bold fs-5 pe-2 border-end border-secondary">ICE BEAR</span>
+          <div class="d-flex gap-2 ms-1">
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Síguenos en Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Síguenos en Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Síguenos en TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Canal de YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Enlaces legales con Modales funcionales -->
+        <div class="col-md-4 text-center">
+          <a href="#" class="text-white text-decoration-none small me-2" data-bs-toggle="modal" data-bs-target="#modalTerminos">
+            Términos y Condiciones
+          </a>
+          <span class="text-secondary">|</span>
+          <a href="#" class="text-white text-decoration-none small ms-2" data-bs-toggle="modal" data-bs-target="#modalPrivacidad">
+            Aviso de Privacidad
+          </a>
+        </div>
+
+        <!-- Copyright -->
+        <div class="col-md-4 text-center text-md-end">
+          <small class="text-light">© 2026 ICE BEAR. Todos los derechos reservados.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== OFFCANVAS CARRITO DE COMPRAS FUNCIONAL ==================== -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header bg-primary text-white navbar-icebear">
+      <h5 class="offcanvas-title fw-bold" id="cartOffcanvasLabel">
+        <i class="bi bi-cart3 me-2"></i>Tu Carrito ICE BEAR
+      </h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsContainer" class="flex-grow-1 overflow-auto"></div>
+
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between small mb-1">
+          <span>Subtotal:</span>
+          <span id="cartSubtotal" class="fw-semibold">$0 MXN</span>
+        </div>
+        <div class="d-flex justify-content-between small text-success mb-2">
+          <span>Descuento aplicado:</span>
+          <span id="cartDiscount" class="fw-semibold">$0 MXN</span>
+        </div>
+        <div class="d-flex justify-content-between fs-5 fw-bold text-primary mb-3">
+          <span>Total:</span>
+          <span id="cartTotal">$0 MXN</span>
+        </div>
+        <div class="d-grid gap-2">
+          <button id="btnCheckoutCart" class="btn btn-icebear py-2">
+            <i class="bi bi-bag-check-fill me-2"></i>Confirmar Compra
+          </button>
+          <button id="btnClearCart" class="btn btn-outline-secondary btn-sm">
+            Vaciar Carrito
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL COMPRA EXITOSA ==================== -->
+  <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow">
+        <div class="modal-header bg-success text-white rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-check-circle-fill me-2"></i>¡Pedido Confirmado!</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body text-center py-4">
+          <img src="assets/img/logo-icebear.svg" alt="ICE BEAR" width="72" class="mb-3">
+          <h5 class="fw-bold text-dark">¡Gracias por comprar en ICE BEAR!</h5>
+          <p class="text-muted mb-0">Estamos preparando tus paletas y helados artesanales. Recibirás tu orden fría y lista para disfrutar.</p>
+        </div>
+        <div class="modal-footer border-0 justify-content-center pb-4">
+          <button type="button" class="btn btn-icebear px-4" data-bs-dismiss="modal">¡Genial!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODALES LEGALES (Términos y Privacidad) ==================== -->
+  <div class="modal fade" id="modalTerminos" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content rounded-4">
+        <div class="modal-header navbar-icebear text-white">
+          <h5 class="modal-title fw-bold">Términos y Condiciones — ICE BEAR</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>1. Alcance del servicio:</strong> Todos los precios publicados en ICE BEAR están expresados en Pesos Mexicanos (MXN) e incluyen IVA.</p>
+          <p><strong>2. Promociones vigentes:</strong> La promoción "Lleva 2 y obtén 1 gratis" aplica automáticamente en el carrito al agregar 3 o más productos seleccionados.</p>
+          <p><strong>3. Pedidos especiales:</strong> Para eventos mayores a 30 paletas se requiere realizar la solicitud con al menos 48 horas de anticipación.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-icebear btn-sm px-4" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalPrivacidad" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content rounded-4">
+        <div class="modal-header navbar-icebear text-white">
+          <h5 class="modal-title fw-bold">Aviso de Privacidad — ICE BEAR</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>ICE BEAR Heladería Artesanal</strong>, con domicilio en Av. Paletas 123, CDMX, protege tus datos personales conforme a la legislación vigente.</p>
+          <p>Los datos recabados en el formulario de pedidos especiales (nombre, teléfono, correo electrónico y fecha de evento) se utilizan exclusivamente para dar seguimiento y entrega a tu pedido.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-icebear btn-sm px-4" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (Incluye Popper.js para Tooltips y Popovers) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Lógica personalizada ICE BEAR -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+/* ==========================================================================
+   ICE BEAR - Heladería Virtual | Estilos Personalizados sobre Bootstrap 5.3
+   ========================================================================== */
+
+:root {
+  --ib-navy: #0d3b66;
+  --ib-primary: #145da0;
+  --ib-sky: #d8ecff;
+  --ib-ice: #eef6ff;
+  --ib-accent: #00b4d8;
+  --ib-dark: #092642;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f7fbff;
+  color: #1b2a41;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar fiel a la maqueta (.navbar.bg-primary) */
+.navbar-icebear {
+  background: linear-gradient(90deg, var(--ib-navy) 0%, var(--ib-primary) 100%) !important;
+  box-shadow: 0 4px 14px rgba(13, 59, 102, 0.18);
+}
+
+.navbar-brand-divider {
+  border-right: 2px solid rgba(255, 255, 255, 0.35);
+  padding-right: 1rem;
+  margin-right: 0.75rem;
+}
+
+.navbar-icebear .nav-link {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-weight: 500;
+  padding: 0.45rem 1rem !important;
+  border-radius: 50rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar-icebear .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff !important;
+}
+
+.navbar-icebear .nav-link.active {
+  background-color: #d8ecff !important;
+  color: var(--ib-navy) !important;
+  font-weight: 700;
+}
+
+.btn-pedidos-nav {
+  background-color: #ffffff;
+  color: var(--ib-navy);
+  font-weight: 700;
+  border-radius: 50rem;
+  padding: 0.4rem 1.2rem;
+  border: 2px solid #ffffff;
+  transition: all 0.2s ease;
+}
+
+.btn-pedidos-nav:hover,
+.btn-pedidos-nav.active {
+  background-color: #caf0f8;
+  color: var(--ib-navy);
+  border-color: #caf0f8;
+  transform: translateY(-1px);
+}
+
+/* Hero Banner & Carousel */
+.hero-icebear {
+  background: linear-gradient(135deg, #d8ecff 0%, #c2e2ff 100%);
+  border-radius: 1.25rem;
+  border: 1px solid #b6daff;
+  overflow: hidden;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: var(--ib-navy);
+  border-radius: 50%;
+  padding: 1.15rem;
+  background-size: 55% 55%;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: var(--ib-navy);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Títulos con líneas laterales (Nuestros Productos) */
+.section-divider-title {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--ib-navy);
+  font-weight: 800;
+}
+
+.section-divider-title::before,
+.section-divider-title::after {
+  content: '';
+  flex: 1;
+  border-bottom: 2px solid #b8d8f8;
+}
+
+.section-divider-title:not(:empty)::before {
+  margin-right: 1.25rem;
+}
+
+.section-divider-title:not(:empty)::after {
+  margin-left: 1.25rem;
+}
+
+/* Tarjetas de productos */
+.card-product {
+  border: 1px solid #d4e7fb;
+  border-radius: 1.15rem;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  background: #ffffff;
+}
+
+.card-product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(13, 59, 102, 0.12);
+}
+
+.card-product img {
+  border-radius: 0.85rem;
+  object-fit: cover;
+  height: 165px;
+  width: 100%;
+}
+
+.btn-icebear {
+  background-color: var(--ib-navy);
+  border-color: var(--ib-navy);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 50rem;
+  transition: all 0.2s ease;
+}
+
+.btn-icebear:hover {
+  background-color: var(--ib-primary);
+  border-color: var(--ib-primary);
+  color: #ffffff;
+  transform: scale(1.02);
+}
+
+.btn-outline-icebear {
+  border: 2px solid var(--ib-navy);
+  color: var(--ib-navy);
+  font-weight: 600;
+  border-radius: 50rem;
+}
+
+.btn-outline-icebear:hover {
+  background-color: var(--ib-navy);
+  color: #ffffff;
+}
+
+/* Banner de Promociones (.alert.alert-info) */
+.alert-icebear {
+  background: linear-gradient(90deg, #d8ecff 0%, #e7f3ff 100%);
+  border: 1px solid #b6daff;
+  border-radius: 1.15rem;
+  color: var(--ib-navy);
+}
+
+/* Sidebar Categorías (productos.html) */
+.sidebar-categorias .list-group-item {
+  border: none;
+  border-radius: 0.65rem !important;
+  margin-bottom: 0.35rem;
+  font-weight: 500;
+  color: var(--ib-navy);
+  background-color: #f0f7ff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sidebar-categorias .list-group-item:hover {
+  background-color: #d8ecff;
+}
+
+.sidebar-categorias .list-group-item.active {
+  background-color: var(--ib-navy);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Encabezados de panel (Destacados, Novedades, Contacto, Pedidos) */
+.panel-header-icebear {
+  background-color: var(--ib-navy);
+  color: #ffffff;
+  border-radius: 0.85rem 0.85rem 0 0;
+  padding: 0.85rem 1.25rem;
+  font-weight: 700;
+}
+
+.panel-box-icebear {
+  background: #ffffff;
+  border: 1px solid #d4e7fb;
+  border-radius: 0.95rem;
+  box-shadow: 0 4px 12px rgba(13, 59, 102, 0.05);
+}
+
+/* Accordion personalizado */
+.accordion-icebear .accordion-button {
+  background-color: var(--ib-navy);
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 0.85rem !important;
+}
+
+.accordion-icebear .accordion-button:not(.collapsed) {
+  background-color: var(--ib-navy);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.accordion-icebear .accordion-button::after {
+  filter: brightness(0) invert(1);
+}
+
+/* Redes Sociales circulares */
+.social-circle-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--ib-navy);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.social-circle-btn:hover {
+  background-color: var(--ib-primary);
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* Footer (.container-fluid.bg-dark.text-white) */
+.footer-icebear {
+  background-color: var(--ib-dark) !important;
+  color: #ffffff;
+}
+
+.footer-social-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: var(--ib-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.footer-social-icon:hover {
+  transform: scale(1.1);
+  color: var(--ib-primary);
+}
+
+/* Custom Popover styling */
+.popover {
+  border: 2px solid var(--ib-navy);
+  border-radius: 0.85rem;
+  box-shadow: 0 10px 25px rgba(13, 59, 102, 0.18);
+}
+
+.popover-header {
+  background-color: var(--ib-navy);
+  color: #ffffff;
+  font-weight: 700;
+  border-top-left-radius: 0.7rem;
+  border-top-right-radius: 0.7rem;
+}

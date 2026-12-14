@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICE BEAR | Paletas y Helados Artesanales - Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- ==================== HEADER (.navbar.bg-primary) ==================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary navbar-icebear py-2 sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center fw-bold fs-4 navbar-brand-divider" href="index.html"
+           data-bs-toggle="tooltip" data-bs-placement="bottom" title="Volver al inicio de ICE BEAR">
+          <img src="assets/img/logo-icebear.svg" alt="Logo ICE BEAR" width="42" height="42" class="me-2 rounded-circle bg-white p-1">
+          <span>ICE BEAR</span>
+        </a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarIceBear"
+                aria-controls="navbarIceBear" aria-expanded="false" aria-label="Mostrar menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarIceBear">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Página principal y productos estrella">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="productos.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Catálogo completo por categorías">Productos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="destacados.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Favoritos y nuevos sabores">Destacados</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="promociones.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ofertas y paquetes especiales">Promociones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="contacto.html"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ubicación, horarios y cotizaciones">Contacto</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-3">
+            <!-- Botón Carrito con Tooltip y Badge dinámico -->
+            <button class="btn btn-link text-white position-relative p-1 text-decoration-none" type="button"
+                    data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas"
+                    title="Abrir carrito de compras">
+              <i class="bi bi-cart3 fs-4" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Ver tu carrito"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger cart-count-badge" style="display:none;">0</span>
+            </button>
+
+            <!-- Botón Pedidos -->
+            <a href="contacto.html#seccion-pedido" class="btn btn-pedidos-nav "
+               data-bs-toggle="tooltip" data-bs-placement="bottom" title="Haz un pedido especial para tu evento">
+              Pedidos
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== MAIN (.container.mt-4) ==================== -->
+  <main class="container mt-4">
+
+    <!-- Carrusel Principal (<div id="carousel" class="carousel slide">) -->
+    <section aria-label="Promociones principales">
+      <div id="carousel" class="carousel slide hero-icebear shadow-sm" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+
+        <div class="carousel-inner py-4 px-5">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row align-items-center g-4">
+              <div class="col-md-6 text-center">
+                <img src="assets/img/hero-paletas.svg" class="img-fluid rounded-4 shadow-sm" alt="Paletas ICE BEAR">
+              </div>
+              <div class="col-md-6 text-center text-md-start">
+                <span class="badge bg-primary rounded-pill px-3 py-2 mb-2">100% Natural y Artesanal</span>
+                <h1 class="display-4 fw-bold text-primary mb-1" style="color:#0d3b66 !important;">ICE BEAR</h1>
+                <h2 class="h4 fw-bold text-dark">Paletas y Helados para todos</h2>
+                <p class="lead text-secondary mb-4">¡Refresca tu día!</p>
+                <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
+                  <a href="productos.html" class="btn btn-icebear btn-lg px-4"
+                     data-bs-toggle="tooltip" data-bs-placement="top" title="Explora todos nuestros sabores">
+                    Ver Productos <i class="bi bi-chevron-right ms-1"></i>
+                  </a>
+                  <button type="button" class="btn btn-outline-icebear btn-lg px-3"
+                          data-bs-toggle="popover" data-bs-placement="top"
+                          title="Calidad ICE BEAR"
+                          data-bs-content="Elaboramos cada paleta diariamente con fruta fresca de temporada, sin conservadores artificiales y con opción sin azúcar.">
+                    <i class="bi bi-info-circle me-1"></i> ¿Por qué elegirnos?
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row align-items-center g-4">
+              <div class="col-md-6 text-center">
+                <img src="assets/img/hero-helados.svg" class="img-fluid rounded-4 shadow-sm" alt="Helados Cremosos">
+              </div>
+              <div class="col-md-6 text-center text-md-start">
+                <span class="badge bg-info text-dark rounded-pill px-3 py-2 mb-2">Textura Irresistible</span>
+                <h2 class="display-5 fw-bold" style="color:#0d3b66;">Helados Cremosos</h2>
+                <p class="h5 text-dark mb-2">Vainilla de Papantla, Chocolate Belga y más</p>
+                <p class="text-secondary mb-4">Preparados con leche entera fresca y crema batida artesanal.</p>
+                <a href="destacados.html" class="btn btn-icebear btn-lg px-4">
+                  Ver Destacados <i class="bi bi-star-fill ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <div class="row align-items-center g-4">
+              <div class="col-md-6 text-center">
+                <img src="assets/img/hero-figuras.svg" class="img-fluid rounded-4 shadow-sm" alt="Paletas de Figuras">
+              </div>
+              <div class="col-md-6 text-center text-md-start">
+                <span class="badge bg-warning text-dark rounded-pill px-3 py-2 mb-2">Edición Especial</span>
+                <h2 class="display-5 fw-bold" style="color:#0d3b66;">Paletas de Figuras</h2>
+                <p class="h5 text-dark mb-2">Diseños divertidos para fiestas y eventos</p>
+                <p class="text-secondary mb-4">Personalizamos tus pedidos para cumpleaños y reuniones.</p>
+                <a href="contacto.html#seccion-pedido" class="btn btn-icebear btn-lg px-4">
+                  Cotizar Evento <i class="bi bi-calendar-heart ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev"
+                data-bs-toggle="tooltip" data-bs-placement="right" title="Anterior">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next"
+                data-bs-toggle="tooltip" data-bs-placement="left" title="Siguiente">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Sección Nuestros Productos (.row .col-md-4 .card) -->
+    <section class="mt-5" aria-labelledby="titulo-productos">
+      <h2 id="titulo-productos" class="section-divider-title h3 mb-4">Nuestros Productos</h2>
+
+      <div class="row g-4">
+        <!-- Card 1: Paletas Frutales -->
+        <div class="col-md-4">
+          <div class="card card-product h-100 p-3 text-center">
+            <img src="assets/img/prod-frutales.svg" class="card-img-top mb-3" alt="Paletas Frutales">
+            <div class="card-body d-flex flex-column p-1">
+              <h3 class="h5 fw-bold" style="color:#0d3b66;">Paletas Frutales</h3>
+              <p class="card-text text-muted small mb-2">Sabores naturales y refrescantes.</p>
+              <p class="fs-5 fw-bold text-dark mb-3">$25 MXN</p>
+              <div class="mt-auto d-flex justify-content-center gap-2">
+                <button type="button" class="btn btn-icebear px-4 btn-add-cart"
+                        data-name="Paleta Frutal (Mango)" data-price="25" data-category="Paletas Frutales"
+                        data-bs-toggle="tooltip" data-bs-placement="top" title="Agregar paleta frutal al carrito">
+                  Comprar
+                </button>
+                <button type="button" class="btn btn-outline-icebear px-3"
+                        data-bs-toggle="popover" data-bs-placement="top"
+                        title="Sabores Frutales"
+                        data-bs-content="Disponible en Mango Ataúlfo, Fresa Silvestre, Limón con Chía y Tamarindo. 95 kcal por pieza.">
+                  <i class="bi bi-info-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Helados Cremosos -->
+        <div class="col-md-4">
+          <div class="card card-product h-100 p-3 text-center">
+            <img src="assets/img/prod-cremosos.svg" class="card-img-top mb-3" alt="Helados Cremosos">
+            <div class="card-body d-flex flex-column p-1">
+              <h3 class="h5 fw-bold" style="color:#0d3b66;">Helados Cremosos</h3>
+              <p class="card-text text-muted small mb-2">Disfruta su textura única.</p>
+              <p class="fs-5 fw-bold text-dark mb-3">$35 MXN</p>
+              <div class="mt-auto d-flex justify-content-center gap-2">
+                <button type="button" class="btn btn-icebear px-4 btn-add-cart"
+                        data-name="Helado Cremoso (Chocolate)" data-price="35" data-category="Helados Cremosos"
+                        data-bs-toggle="tooltip" data-bs-placement="top" title="Agregar helado cremoso al carrito">
+                  Comprar
+                </button>
+                <button type="button" class="btn btn-outline-icebear px-3"
+                        data-bs-toggle="popover" data-bs-placement="top"
+                        title="Ingredientes Cremosos"
+                        data-bs-content="Hecho con leche fresca de rancho, cacao 70% y vainilla natural. Incluye cono crujiente o vaso.">
+                  <i class="bi bi-info-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Paletas de Figuras -->
+        <div class="col-md-4">
+          <div class="card card-product h-100 p-3 text-center">
+            <img src="assets/img/prod-figuras.svg" class="card-img-top mb-3" alt="Paletas de Figuras">
+            <div class="card-body d-flex flex-column p-1">
+              <h3 class="h5 fw-bold" style="color:#0d3b66;">Paletas de Figuras</h3>
+              <p class="card-text text-muted small mb-2">Diversión en cada paleta.</p>
+              <p class="fs-5 fw-bold text-dark mb-3">$30 MXN</p>
+              <div class="mt-auto d-flex justify-content-center gap-2">
+                <button type="button" class="btn btn-icebear px-4 btn-add-cart"
+                        data-name="Paleta Figura Osito ICE BEAR" data-price="30" data-category="Paletas de Figuras"
+                        data-bs-toggle="tooltip" data-bs-placement="top" title="Agregar paleta de figura al carrito">
+                  Comprar
+                </button>
+                <button type="button" class="btn btn-outline-icebear px-3"
+                        data-bs-toggle="popover" data-bs-placement="top"
+                        title="Edición ICE BEAR"
+                        data-bs-content="Molde exclusivo de osito polar sabor mora azul con centro cremoso de leche condensada.">
+                  <i class="bi bi-info-lg"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner Inferior Promociones (.alert.alert-info.d-flex.justify-content-between) -->
+    <section class="mt-5" aria-label="Promociones especiales">
+      <div class="alert alert-info alert-icebear d-flex flex-column flex-md-row align-items-center justify-content-between p-4 shadow-sm gap-3" role="alert">
+        <div class="d-flex align-items-center gap-3 text-center text-md-start">
+          <i class="bi bi-gift-fill display-5" style="color:#0d3b66;"></i>
+          <div>
+            <h3 class="h4 fw-bold mb-1" style="color:#0d3b66;">¡Promociones Especiales!</h3>
+            <p class="mb-0 text-dark">Lleva 2 y obtén 1 gratis en paletas seleccionadas.</p>
+          </div>
+        </div>
+        <a href="promociones.html" class="btn btn-icebear px-4 py-2 text-nowrap"
+           data-bs-toggle="tooltip" data-bs-placement="top" title="Conoce todas nuestras ofertas vigentes">
+          Ver Promociones
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER (.container-fluid.bg-dark.text-white) ==================== -->
+  <footer class="container-fluid bg-dark text-white footer-icebear py-4 mt-5">
+    <div class="container">
+      <div class="row align-items-center gy-3">
+        <!-- Marca y Redes Sociales -->
+        <div class="col-md-4 d-flex align-items-center justify-content-center justify-content-md-start gap-2">
+          <img src="assets/img/logo-icebear.svg" alt="ICE BEAR" width="38" height="38" class="rounded-circle bg-white p-1">
+          <span class="fw-bold fs-5 pe-2 border-end border-secondary">ICE BEAR</span>
+          <div class="d-flex gap-2 ms-1">
+            <a href="https://facebook.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Síguenos en Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Síguenos en Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Síguenos en TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" class="footer-social-icon"
+               data-bs-toggle="tooltip" data-bs-placement="top" title="Canal de YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Enlaces legales con Modales funcionales -->
+        <div class="col-md-4 text-center">
+          <a href="#" class="text-white text-decoration-none small me-2" data-bs-toggle="modal" data-bs-target="#modalTerminos">
+            Términos y Condiciones
+          </a>
+          <span class="text-secondary">|</span>
+          <a href="#" class="text-white text-decoration-none small ms-2" data-bs-toggle="modal" data-bs-target="#modalPrivacidad">
+            Aviso de Privacidad
+          </a>
+        </div>
+
+        <!-- Copyright -->
+        <div class="col-md-4 text-center text-md-end">
+          <small class="text-light">© 2026 ICE BEAR. Todos los derechos reservados.</small>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== OFFCANVAS CARRITO DE COMPRAS FUNCIONAL ==================== -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+    <div class="offcanvas-header bg-primary text-white navbar-icebear">
+      <h5 class="offcanvas-title fw-bold" id="cartOffcanvasLabel">
+        <i class="bi bi-cart3 me-2"></i>Tu Carrito ICE BEAR
+      </h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <div id="cartItemsContainer" class="flex-grow-1 overflow-auto"></div>
+
+      <div class="border-top pt-3 mt-3">
+        <div class="d-flex justify-content-between small mb-1">
+          <span>Subtotal:</span>
+          <span id="cartSubtotal" class="fw-semibold">$0 MXN</span>
+        </div>
+        <div class="d-flex justify-content-between small text-success mb-2">
+          <span>Descuento aplicado:</span>
+          <span id="cartDiscount" class="fw-semibold">$0 MXN</span>
+        </div>
+        <div class="d-flex justify-content-between fs-5 fw-bold text-primary mb-3">
+          <span>Total:</span>
+          <span id="cartTotal">$0 MXN</span>
+        </div>
+        <div class="d-grid gap-2">
+          <button id="btnCheckoutCart" class="btn btn-icebear py-2">
+            <i class="bi bi-bag-check-fill me-2"></i>Confirmar Compra
+          </button>
+          <button id="btnClearCart" class="btn btn-outline-secondary btn-sm">
+            Vaciar Carrito
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL COMPRA EXITOSA ==================== -->
+  <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow">
+        <div class="modal-header bg-success text-white rounded-top-4">
+          <h5 class="modal-title fw-bold"><i class="bi bi-check-circle-fill me-2"></i>¡Pedido Confirmado!</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body text-center py-4">
+          <img src="assets/img/logo-icebear.svg" alt="ICE BEAR" width="72" class="mb-3">
+          <h5 class="fw-bold text-dark">¡Gracias por comprar en ICE BEAR!</h5>
+          <p class="text-muted mb-0">Estamos preparando tus paletas y helados artesanales. Recibirás tu orden fría y lista para disfrutar.</p>
+        </div>
+        <div class="modal-footer border-0 justify-content-center pb-4">
+          <button type="button" class="btn btn-icebear px-4" data-bs-dismiss="modal">¡Genial!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODALES LEGALES (Términos y Privacidad) ==================== -->
+  <div class="modal fade" id="modalTerminos" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content rounded-4">
+        <div class="modal-header navbar-icebear text-white">
+          <h5 class="modal-title fw-bold">Términos y Condiciones — ICE BEAR</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>1. Alcance del servicio:</strong> Todos los precios publicados en ICE BEAR están expresados en Pesos Mexicanos (MXN) e incluyen IVA.</p>
+          <p><strong>2. Promociones vigentes:</strong> La promoción "Lleva 2 y obtén 1 gratis" aplica automáticamente en el carrito al agregar 3 o más productos seleccionados.</p>
+          <p><strong>3. Pedidos especiales:</strong> Para eventos mayores a 30 paletas se requiere realizar la solicitud con al menos 48 horas de anticipación.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-icebear btn-sm px-4" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalPrivacidad" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content rounded-4">
+        <div class="modal-header navbar-icebear text-white">
+          <h5 class="modal-title fw-bold">Aviso de Privacidad — ICE BEAR</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>ICE BEAR Heladería Artesanal</strong>, con domicilio en Av. Paletas 123, CDMX, protege tus datos personales conforme a la legislación vigente.</p>
+          <p>Los datos recabados en el formulario de pedidos especiales (nombre, teléfono, correo electrónico y fecha de evento) se utilizan exclusivamente para dar seguimiento y entrega a tu pedido.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-icebear btn-sm px-4" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3.3 Bundle JS (Incluye Popper.js para Tooltips y Popovers) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Lógica personalizada ICE BEAR -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
